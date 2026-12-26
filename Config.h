@@ -133,7 +133,7 @@
 // ---------------------------------------------------------------------------
 
 #define CONNECTION_SLOW_RETRY_LIMIT                 12                                         // Internal backoff threshold before deep retry spacing
-#define CONNECTION_DEEP_BACKOFF_INTERVAL_MINUTES    60                                         // Internal deep retry spacing, in minutes
+#define CONNECTION_DEEP_BACKOFF_INTERVAL_MINUTES    30                                         // Internal deep retry spacing, in minutes
 
 // ═════════════════════════════════════════════════════════════════════════════
 // SECTION 2 — NETWORK & ENVIRONMENT
